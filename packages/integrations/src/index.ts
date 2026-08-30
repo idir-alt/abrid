@@ -144,3 +144,5 @@ export class IntegrationRegistry {
 }
 
 export const defaultIntegrationRegistry = new IntegrationRegistry();
+
+export * from './quickbooks';
